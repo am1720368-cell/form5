@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heart Animation by Amin El_Tokhy</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <div class="background">
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+    <div class="circle c3"></div>
+  </div>
+
+  <div class="smoke"></div>
+  <div class="smoke smoke2"></div>
+
+  <div class="container">
+    <!-- <h1><span class="green">Heart</span> Animation CSS</h1> -->
+    <div class="heart" id="heart"></div><br><br><br>
+    <p class="credit">for <span>Fatma Nehmedo</span></p>
+  </div>
+
+  <script>
+    const heart = document.getElementById('heart');
+    heart.addEventListener('click', () => {
+      heart.classList.add('active');
+      setTimeout(() => heart.classList.remove('active'), 600);
+    });
+  </script>
+</body>
+</html>
